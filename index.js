@@ -108,7 +108,7 @@ function showColdMessage() {
 
 checkTemperature(15, showHotMessage, showColdMessage);
 checkTemperature(
-  15,
+  33,
   function () {
     console.log('It`s quite hot, isn`t it?');
   },
