@@ -18,7 +18,9 @@ const {
   country = 'Unknown',
 } = movie;
 
+console.log(title);
 console.log(directorName);
+console.log(year);
 console.log(genre);
 console.log(rating);
 console.log(country);
@@ -52,6 +54,9 @@ const order = {
 
 const { id, customer, product, ...additionalInfo } = order;
 
+console.log(id);
+console.log(customer);
+console.log(product);
 console.log(additionalInfo);
 
 function calculateTotal(...args) {
@@ -83,31 +88,31 @@ console.log(newUser);
 console.log(anotherUser);
 
 // Завдання 5. Callback Functions
-function checkTemperature(onHot, onCold) {
-  const temperature = Number(prompt('What is the temperature?'));
+function checkTemperature(temperature, onHot, onCold) {
   if (temperature >= 25) {
     onHot();
   } else if (temperature < 25) {
     onCold();
   } else {
-    alert('Invalid input');
+    console.log('Invalid input');
   }
 }
 
 function showHotMessage() {
-  alert('It`s quite hot, isn`t it?');
+  console.log('It`s quite hot, isn`t it?');
 }
 
 function showColdMessage() {
-  alert('It`s not too hot today');
+  console.log('It`s not too hot today');
 }
 
-checkTemperature(showHotMessage, showColdMessage);
+checkTemperature(15, showHotMessage, showColdMessage);
 checkTemperature(
+  15,
   function () {
-    alert('It`s quite hot, isn`t it?');
+    console.log('It`s quite hot, isn`t it?');
   },
   function () {
-    alert('It`s not too hot today');
+    console.log('It`s not too hot today');
   }
 );
